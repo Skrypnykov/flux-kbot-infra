@@ -7,4 +7,4 @@ spec:
   interval: 1m0s
   url: https://github.com/Skrypnykov/kbot
   ref:
-    branch: main
+    branch: develop
